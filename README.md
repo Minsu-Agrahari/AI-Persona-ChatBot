@@ -1,4 +1,4 @@
-# AI ChatBot
+# AI Persona ChatBot 🍵
 
 <p align="center">
   <img src="./img/banner.svg" alt="AI ChatBot banner" width="100%">
