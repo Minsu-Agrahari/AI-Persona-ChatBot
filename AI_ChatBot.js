@@ -112,6 +112,6 @@ while (true) {
     await main(userInput);
 }
 
-console.log(`\n\n---------- 🍵 Chai Katam hoo gayi ----------`);
+console.log(`\n\n---------- 🍵 Chai Katam hoo gaya ji! ek aur cup chai le kar aata hu... ----------`);
 
 rl.close();
