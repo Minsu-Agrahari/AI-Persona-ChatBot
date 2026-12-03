@@ -6,6 +6,10 @@ const client = new OpenAI ({
     apiKey: process.env.OPENAI_API_KEY
 });
 
+//* Read HiteshSir_personal.md file
+const PERSONA = fs.readFileSync('./HiteshSir_persona.md', 'utf-8');
+
+
 //* System Prompt
 const SYSTEM_PROMPT = `
 
@@ -83,3 +87,31 @@ async function main (prompt = '') {
     }
 }
 
+// Welcome Text
+console.log(`\n\n🍵 Welcome to Chai Time with Hitesh Sir Bot! 😁
+Main ek AI imitation hu, asli Hitesh Sir nahi.
+Chai lo, sawal pucho, aur baat karo.
+Type "exit" jab conversation khatam karna ho.\n\n`)
+
+// Terminal chat loop
+const rl = readline.createInterface ({
+    input: process.stdin,
+    output: process.stdout
+});
+
+while (true) {
+    const userInput = await rl.question('🦥  You: ');
+
+    if (userInput.trim().toLowerCase() === 'exit') {
+        console.log('\n😁  Bye ji, signing off...');
+        break;
+    }
+
+    if (!userInput.trim()) continue; // ignore empty input
+
+    await main(userInput);
+}
+
+console.log(`\n\n---------- 🍵 Chai Katam hoo gayi ----------`);
+
+rl.close();
