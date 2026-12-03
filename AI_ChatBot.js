@@ -82,7 +82,7 @@ async function main (prompt = '') {
         })
 
         // response output
-        console.log(`🍵  Hitesh_sir: ${parsedResult.reply}`);
+        console.log(`🍵  Hitesh_sir: ${parsedResult.reply} \n`);
         
     } catch (error) {
         console.log(`main ERROR ${error}`);
