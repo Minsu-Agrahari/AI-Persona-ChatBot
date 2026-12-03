@@ -20,31 +20,74 @@ A terminal-based AI chat application that responds using a Hitesh Choudhary-insp
 - OpenAI Node.js SDK
 - `dotenv`
 
-## Prerequisites
+## Setup Instructions
+
+### Prerequisites
 
 - Node.js 18 or later
 - npm
-- An OpenAI API key
+- An active OpenAI API account and API key
 
-## Installation
+### 1. Get the project
 
-1. Clone or download this repository.
-2. Open a terminal in the project directory.
-3. Install dependencies:
+Clone the repository, or download and extract it as a ZIP file:
 
-   ```bash
-   npm install
-   ```
+```bash
+git clone <repository-url>
+cd AI_ChatBot
+```
 
-4. Create a `.env` file in the project root:
+Alternatively, open the existing project folder directly in VS Code.
+
+### 2. Verify Node.js and npm
+
+```bash
+node --version
+npm --version
+```
+
+Both commands should print a version number. If they do not, install Node.js from the official Node.js website and reopen the terminal.
+
+### 3. Install dependencies
+
+From the project root, run:
+
+```bash
+npm install
+```
+
+### 4. Configure the OpenAI API key
+
+1. Create an API key in your OpenAI account.
+2. Create a file named `.env` in the project root.
+3. Add your key to the file:
 
    ```env
    OPENAI_API_KEY=your_openai_api_key
    ```
 
+Do not add the `.env` file to source control or share its contents. The project `.gitignore` already excludes `.env` files.
+
+### 5. Run the setup check
+
+Confirm that the required files are present:
+
+```text
+AI_ChatBot.js
+HiteshSir_persona.md
+package.json
+.env
+```
+
 ## Usage
 
 Start the chatbot:
+
+```bash
+npm start
+```
+
+You can also run the entry file directly:
 
 ```bash
 node AI_ChatBot.js

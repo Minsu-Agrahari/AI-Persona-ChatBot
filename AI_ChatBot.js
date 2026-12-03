@@ -1,5 +1,7 @@
 import 'dotenv/config';
 import { OpenAI } from 'openai';
+import fs from 'fs';
+import readline from 'readline/promises';
 
 //* OpenAI API call
 const client = new OpenAI ({
