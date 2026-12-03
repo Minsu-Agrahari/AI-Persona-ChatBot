@@ -1,5 +1,9 @@
 # AI ChatBot
 
+<p align="center">
+  <img src="./img/banner.svg" alt="AI ChatBot banner" width="100%">
+</p>
+
 A terminal-based AI chat application that responds using a Hitesh Choudhary-inspired persona. It uses the OpenAI API for conversation and maintains chat history for the duration of a session.
 
 > This is an unofficial AI imitation for educational and entertainment purposes. It does not represent the real Hitesh Choudhary.
