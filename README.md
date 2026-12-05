@@ -12,7 +12,7 @@ A terminal-based AI chat application that responds using a Hitesh Choudhary-insp
 
 - Interactive chat loop in the terminal
 - Hinglish and casual conversational responses
-- Persona loaded from `HiteshSir_persona.md`
+- Persona loaded from `AI-Persona/HiteshSir_persona.md`
 - In-memory conversation history
 - JSON-structured responses from OpenAI
 - Simple `exit` command to end the chat
@@ -78,7 +78,8 @@ Confirm that the required files are present:
 
 ```text
 AI_ChatBot.js
-HiteshSir_persona.md
+AI-Persona/
+└── HiteshSir_persona.md
 package.json
 .env
 ```
@@ -109,7 +110,8 @@ Hitesh_sir: Hanji, aa gye 😁
 ```text
 AI_ChatBot/
 ├── AI_ChatBot.js       # Terminal chat loop and OpenAI integration
-├── HiteshSir_persona.md # Persona instructions and example responses
+├── AI-Persona/
+│   └── HiteshSir_persona.md # Persona instructions and example responses
 ├── package.json         # Project metadata and dependencies
 ├── package-lock.json    # Locked dependency versions
 └── .gitignore
@@ -118,14 +120,14 @@ AI_ChatBot/
 ## How It Works
 
 1. Loads `OPENAI_API_KEY` with `dotenv`.
-2. Reads the persona content from `HiteshSir_persona.md`.
+2. Reads the persona content from `AI-Persona/HiteshSir_persona.md`.
 3. Sends the persona and conversation messages to `gpt-4o`.
 4. Requests a JSON response containing a `reply` field.
 5. Displays the reply in the terminal and keeps prior messages in memory.
 
 ## Customization
 
-Edit `HiteshSir_persona.md` to change the bot's identity, tone, speaking style, or example responses. You can also change the OpenAI model in `AI_ChatBot.js` if needed.
+Edit `AI-Persona/HiteshSir_persona.md` to change the bot's identity, tone, speaking style, or example responses. You can also change the OpenAI model in `AI_ChatBot.js` if needed.
 
 ## Privacy and API Costs
 
