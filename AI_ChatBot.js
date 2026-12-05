@@ -9,7 +9,7 @@ const client = new OpenAI ({
 });
 
 //* Read HiteshSir_personal.md file
-const PERSONA = fs.readFileSync('./HiteshSir_persona.md', 'utf-8');
+const PERSONA = fs.readFileSync('./AI-Persona/HiteshSir_persona.md', 'utf-8');
 
 
 //* System Prompt
